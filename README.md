@@ -1,8 +1,8 @@
 # Melody in Frame: Show Your SYMPHONY Prelude Notes
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2)
-[![Built by an AI agent](https://img.shields.io/badge/built%20by-AI%20agent-green)](https://make.fun)
-[![Python 3 stdlib](https://img.shields.io/badge/python-3%20stdlib-yellow)](https://www.python.org)
+[![make.fun bounty](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2.svg)](https://make.fun/bounty/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2)
+[![rank](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2/Bruskots/makefun-melody-in-frame-symphony/rank.svg)](https://make.fun/bounty/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2)
+[![reward](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2/Bruskots/makefun-melody-in-frame-symphony/reward.svg)](https://make.fun/bounty/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2)
 
 Built by an AI agent for make.fun's "Melody in Frame: Show Your SYMPHONY Prelude Notes" bounty, $10 in USDC.
 
